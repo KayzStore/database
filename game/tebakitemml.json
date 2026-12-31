@@ -1,0 +1,499 @@
+[
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d5/Blade_of_Despair.png/revision/latest?cb=20210627031620",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item fisik berwarna hijau dengan tambahan Physical Attack paling tinggi di dalam game; pasif Despair-nya meningkatkan Physical Attack lebih besar lagi saat menyerang musuh yang HP-nya berada di bawah 50%.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Blade of Despair",
+        "alias": [
+            "BOD",
+            "Blade of Despair ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/1/12/Malefic_Roar.png/revision/latest?cb=20210616125818",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item penetrasi fisik berbentuk pistol-meriam merah yang menjadi senjata utama untuk menembus pertahanan Tank tebal; pasif Armor Buster-nya menambah Physical Penetration makin tinggi sesuai besarnya Physical Defense lawan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Malefic Roar",
+        "alias": [
+            "Malefic Roar ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/7/72/Malefic_Gun.png/revision/latest?cb=20240706160025",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item Marksman modern berbentuk senapan canggih yang pasif Malefic Energy-nya memperpanjang jangkauan Basic Attack secara signifikan sekaligus memberi tambahan Movement Speed dan Physical Penetration.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Malefic Gun",
+        "alias": [
+            "Malefic Gun ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4f/Sky_Piercer.png/revision/latest?cb=20240731072745",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item eksekutor modern berharga murah dengan pasif Lethality yang langsung mengeksekusi lawan saat HP-nya jatuh di bawah ambang persentase tertentu; menumpuk stack dari eliminasi dan kehilangan sebagian stack saat gugur.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Sky Piercer",
+        "alias": [
+            "SP",
+            "Sky Piercer ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Endless_Battle.png/revision/latest?cb=20240109134914",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item serba guna berbentuk kapak tombak biru yang memberi Lifesteal, Cooldown Reduction, HP, dan Mana Regen; pasif Divine Justice-nya membuat Basic Attack sesudah menggunakan skill menghasilkan True Damage tambahan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Endless Battle",
+        "alias": [
+            "EB",
+            "Endless Battle ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/6/6c/Berserker%27s_Fury.png/revision/latest?cb=20240109135108",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item kapak perang berwarna merah-emas yang menjadi inti build Critical; memberikan tambahan Critical Chance serta Critical Damage besar, dan pasif Doom-nya menambah Physical Attack setiap kali menghasilkan serangan Critical.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Berserker's Fury",
+        "alias": [
+            "Berserker Fury",
+            "Berserkers Fury"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/f/fd/Haas%27_Claws.png/revision/latest?cb=20240109133028",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item cakar berwarna merah-ungu yang menjadi andalan Lifesteal sekaligus Critical; pasif Frenzy-nya memberikan lonjakan Attack Speed besar selama beberapa detik setiap kali serangan menghasilkan Critical.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Haas's Claws",
+        "alias": [
+            "Haas Claws",
+            "Haas' Claws",
+            "Haass Claws"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/45/Windtalker.png/revision/latest?cb=20210616130246",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item pedang angin yang memberikan tambahan Attack Speed dan Movement Speed sangat tinggi; pasif Typhoon-nya secara berkala melepaskan angin topan ber-Magic Damage yang memantul ke beberapa musuh sekaligus.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Windtalker",
+        "alias": [
+            "WT",
+            "Windtalker ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f3/Corrosion_Scythe.png/revision/latest?cb=20210627031037",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item sabit beracun hijau andalan hero Attack Speed; pasif Corrosive-nya membuat setiap Basic Attack memperlambat gerakan target sekaligus menumpuk tambahan Attack Speed hingga beberapa lapis.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Corrosion Scythe",
+        "alias": [
+            "CS",
+            "Corrosion",
+            "Corrosion Scythe ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/1/1a/Demon_Hunter_Sword.png/revision/latest?cb=20210731025511",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item pedang penghancur hero ber-HP tebal; pasif Devour-nya membuat setiap Basic Attack menambahkan Physical Damage berdasarkan persentase sisa HP musuh saat ini sekaligus menumpuk Lifesteal.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Demon Hunter Sword",
+        "alias": [
+            "DHS",
+            "Demon Hunter"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Golden_Staff.png/revision/latest?cb=20210627031811",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item tongkat emas yang meniadakan Critical Chance dan mengubahnya menjadi tambahan Attack Speed; pasif Endless Strike-nya memicu efek on-hit Basic Attack berulang kali pada serangan ketiga (pasangan ikonik DHS dan Corrosion Scythe).\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Golden Staff",
+        "alias": [
+            "GS",
+            "Golden Staff ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Blade_of_the_Heptaseas.png/revision/latest?cb=20210627031239",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item pedang buruan biru-oranye favorit Assassin dan Fighter burst; pasif Ambush-nya memperkuat Basic Attack berikutnya dengan bonus Physical Damage besar dan efek slow jika pengguna tidak menerima atau memberi damage selama 5 detik.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Blade of the Heptaseas",
+        "alias": [
+            "Blade of Heptaseas",
+            "Heptaseas",
+            "BOH",
+            "BHS"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/b/b9/Hunter_Strike.png/revision/latest?cb=20210731111742",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item sabit ungu dengan tambahan Physical Penetration dan Cooldown Reduction; pasif Retribution-nya langsung memberikan lonjakan Movement Speed drastis sesudah mengenai hero atau creep lawan 5 kali berturut-turut.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Hunter Strike",
+        "alias": [
+            "HS",
+            "Hunter Strike ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/7/70/War_Axe.png/revision/latest?cb=20260813140811",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item kapak merah andalan Fighter sustain yang kini juga membawa Spell Vamp tinggi; pasif Fighting Spirit-nya menumpuk tambahan Physical Attack dan True Damage ekstra selama pengguna terus aktif bertempur.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "War Axe",
+        "alias": [
+            "Waraxe",
+            "War Axe ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/8/83/Sea_Halberd.png/revision/latest?cb=20240109134257",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item tombak laut biru anti-regenerasi; pasif Lifebane-nya memangkas efek Shield dan pemulihan HP musuh, sementara pasif Punish-nya memberikan bonus damage ekstra terhadap lawan yang memiliki tambahan HP lebih tinggi.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Sea Halberd",
+        "alias": [
+            "SH",
+            "Halberd",
+            "Sea Halberd ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/2/2b/Rose_Gold_Meteor.png/revision/latest?cb=20210627044010",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item pedang mawar emas pelindung hero tipis; pasif Lifeline-nya otomatis memunculkan perisai tebal beserta tambahan Movement Speed sesaat ketika HP pengguna turun di bawah 30%.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Rose Gold Meteor",
+        "alias": [
+            "RGM",
+            "Rose Gold"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Wind_of_Nature.png/revision/latest?cb=20240109132548",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item penyelamat Marksman berbentuk busur sayap hijau-emas; memiliki skill aktif Wind Chant yang membuat penggunanya kebal sepenuhnya terhadap seluruh Physical Damage selama beberapa detik.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Wind of Nature",
+        "alias": [
+            "WON",
+            "Wind of Nature ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d4/Great_Dragon_Spear.png/revision/latest?cb=20240109133223",
+        "soal": "Kategori: Attack\n\nPetunjuk: Item tombak naga emas pemberi Critical Chance dan Cooldown Reduction; pasif Supreme Warrior-nya memberikan lonjakan Movement Speed besar selama beberapa detik setiap kali pengguna mengaktifkan skill Ultimate.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Great Dragon Spear",
+        "alias": [
+            "GDS",
+            "Dragon Spear"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/6/64/Holy_Crystal.png/revision/latest?cb=20210731030840",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item kristal hijau sumber Magic Power murni terbesar di dalam game; pasif Mystery-nya melipatgandakan total Magic Power secara persentase yang makin meningkat seiring kenaikan level hero.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Holy Crystal",
+        "alias": [
+            "HC",
+            "Holy Crystal ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9a/Divine_Glaive.png/revision/latest?cb=20210524101632",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item pedang biru-emas penembus pertahanan sihir utama; pasif Spellbreaker-nya menambahkan Magic Penetration ekstra sesuai tingginya Magic Defense target sehingga serangan Mage tetap menembus Tank.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Divine Glaive",
+        "alias": [
+            "DG",
+            "Divine Glaive ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/7/7a/Glowing_Wand.png/revision/latest?cb=20261222125005",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item tongkat api yang kini menggabungkan efek bakar dan anti-heal bagi Mage; pasif Scorch-nya membakar musuh berdasarkan persentase Max HP sementara pasif Lifebane-nya mengurangi Shield serta regenerasi HP lawan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Glowing Wand",
+        "alias": [
+            "GW",
+            "Glowing Wand ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/0/07/Wishing_Lantern.png/revision/latest?cb=20240706155956",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item lentera ungu modern penghancur hero ber-HP tebal bagi Mage; pasif Butterfly Goddess-nya memanggil kupu-kupu energi setiap akumulasi Magic Damage tertentu untuk meledakkan target berdasarkan persentase HP saat ini.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Wishing Lantern",
+        "alias": [
+            "WL",
+            "Wishing Lantern ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/44/Blood_Wings.png/revision/latest?cb=20210305055304",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item sayap merah berharga mahal dengan tambahan Magic Power besar; pasif Guard-nya otomatis menciptakan perisai tebal yang beregenerasi ulang dan memberi bonus Movement Speed selama perisai tersebut masih aktif.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Blood Wings",
+        "alias": [
+            "BW",
+            "Blood Wings ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ee/Lightning_Truncheon.png/revision/latest?cb=20210930074036",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item tongkat petir biru favorit Mage burst; pasif Resonate-nya secara berkala melepaskan sambaran petir yang memantul hingga ke beberapa musuh sekaligus memberi tambahan Movement Speed singkat.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Lightning Truncheon",
+        "alias": [
+            "LT",
+            "Lightning Truncheon ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4a/Clock_of_Destiny.png/revision/latest?cb=20210627045114",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item jam pasir ungu-emas modern yang memberi HP, Mana, dan CDR; pasif Destiny-nya menumpuk Hybrid Defense setiap kali memberi Magic Damage serta memulihkan HP dan Mana secara instan saat pengguna berada di ambang kritis.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Clock of Destiny",
+        "alias": [
+            "COD",
+            "Clock of Destiny ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Enchanted_Talisman.png/revision/latest?cb=20210627044432",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item berbentuk kitab sihir biru yang menjadi solusi utama bagi Mage boros Mana; pasif Mana Spring-nya memulihkan Mana terus-menerus dalam jumlah besar dan pasif Magic Mastery-nya meningkatkan batas maksimal Cooldown Reduction hingga 45%.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Enchanted Talisman",
+        "alias": [
+            "ET",
+            "Buku",
+            "Enchanted Talisman ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/d/da/Ice_Queen_Wand.png/revision/latest?cb=20210307060410",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item tongkat es biru pemberi Spell Vamp dan Movement Speed; pasif Ice Bound-nya membuat setiap serangan skill yang mengenai lawan memberikan efek perlambatan gerak yang bisa bertumpuk.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Ice Queen Wand",
+        "alias": [
+            "IQW",
+            "Ice Queen"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4e/Concentrated_Energy.png/revision/latest?cb=20210731031308",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item bola energi merah-ungu pemberi Hybrid Lifesteal/Spell Vamp tinggi bagi Mage jarak dekat; pasif Recharge-nya menumpuk Magic Power tiap memberi Magic Damage dan mendongkrak total Magic Damage saat stack penuh.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Concentrated Energy",
+        "alias": [
+            "CE",
+            "Concentrated Energy ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/2/20/Genius_Wand.png/revision/latest?cb=20231008061208",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item tongkat permata ungu-biru untuk penetrasi sihir sejak early game; pasif Magic-nya mengurangi Magic Defense lawan yang terkena damage secara bertumpuk hingga 3 kali sehingga seluruh rekan tim Magic ikut diuntungkan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Genius Wand",
+        "alias": [
+            "Genius Wand ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/e/ed/Feather_of_Heaven.png/revision/latest?cb=20240109140326",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item bulu emas khusus hero bertipe Magic yang mengandalkan serangan dasar cepat seperti Natan, Harith, atau Kimmy; pasif Affliction-nya membuat setiap Basic Attack menghasilkan bonus Magic Damage tambahan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Feather of Heaven",
+        "alias": [
+            "FOH",
+            "Feather of Heaven ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/2/26/Starlium_Scythe.png/revision/latest?cb=20240620140113",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item sabit biru-ungu pemberi Hybrid Lifesteal, Mana Regen, dan Cooldown Reduction; pasif Crisis-nya membuat Basic Attack sesudah menggunakan skill menghasilkan True Damage berskala Magic Power serta bonus Movement Speed.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Starlium Scythe",
+        "alias": [
+            "Starlium",
+            "Starlium Scythe ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9d/Winter_Crown.png/revision/latest?cb=20240706160002",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item mahkota es hasil revamp yang kini memberi Adaptive Attack sehingga bisa dipakai hero fisik maupun magis; skill aktif Frozen-nya membekukan pengguna agar kebal seluruh damage dan Crowd Control tanpa menghentikan skill tertentu yang sedang berlangsung.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Winter Crown",
+        "alias": [
+            "Winter Truncheon",
+            "Winter",
+            "WC"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/7/71/Fleeting_Time.png/revision/latest?cb=20240706155949",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item jam kristal biru yang kini memberikan Adaptive Attack, HP, dan Cooldown Reduction; pasif Timestream-nya langsung memotong 30% sisa cooldown skill Ultimate setiap kali pengguna mendapatkan kill atau assist.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Fleeting Time",
+        "alias": [
+            "FT",
+            "Fleeting Time ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/c/c5/Flask_of_the_Oasis.png/revision/latest?cb=20240109135304",
+        "soal": "Kategori: Magic\n\nPetunjuk: Item botol kaca biru-emas khusus Support penyembuh dan pemberi perisai; pasif Blessing-nya otomatis memunculkan Shield besar sekaligus memangkas cooldown skill pengguna saat memulihkan rekan yang ber-HP kritis.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Flask of the Oasis",
+        "alias": [
+            "Oasis",
+            "Flask Oasis",
+            "FOTO"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/8/84/Immortality.png/revision/latest?cb=20240728121655",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item perisai emas paling ikonik di fase late game; pasif Immortal-nya menghidupkan kembali pengguna beberapa detik setelah tereliminasi dengan sebagian HP dan perisai sementara agar bisa kabur atau melanjutkan perang.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Immortality",
+        "alias": [
+            "Immo",
+            "Imortal",
+            "Immortality ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/2/21/Valkyrie%27s_Shield.png/revision/latest?cb=20240728122125",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item perisai biru-putih penangkal utama Mage tipe burst sekali combo seperti Eudora atau Kadita; pasif Shield-nya langsung mengaktifkan pengurangan Magic Damage besar sesaat setelah menerima serangan sihir.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Athena's Shield",
+        "alias": [
+            "Athena Shield",
+            "Athena",
+            "Athenas Shield"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d8/Radiant_Armor.png/revision/latest?cb=20240110073249",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item zirah emas penangkal utama Mage tipe damage berkelanjutan seperti Chang'e, Kimmy, atau Harley; pasif Holy Blessing-nya menumpuk tambahan Magic Defense setiap kali pengguna terkena Magic Damage.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Radiant Armor",
+        "alias": [
+            "Radiant",
+            "Radiant Armor ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/40/Antique_Cuirass.png/revision/latest?cb=20240728122516",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item zirah perang penangkal Assassin dan Fighter pengandalan damage skill seperti Fanny atau Saber; pasif Deter-nya mengurangi Physical Attack lawan secara bertumpuk setiap kali mereka menyerang memakai skill.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Antique Cuirass",
+        "alias": [
+            "Antique",
+            "Cuirass",
+            "AC"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/d/d9/Blade_Armor.png/revision/latest?cb=20240728123118",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item zirah berduri dengan tambahan Physical Defense tertinggi untuk menghadapi Marksman; pasif Bladed Armor-nya memantulkan sebagian damage Basic Attack balik ke penyerang sekaligus memberi efek slow.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Blade Armor",
+        "alias": [
+            "BA",
+            "Blade Armor ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/e/e3/Dominance_Ice.png/revision/latest?cb=20240728122016",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item perisai es biru wajib bagi Roamer dan Tank garis depan; pasif Arctic Cold-nya menurunkan Attack Speed musuh yang menyerang, sementara pasif Lifebane-nya memotong Shield dan regenerasi HP lawan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Dominance Ice",
+        "alias": [
+            "Domi",
+            "Dominance",
+            "DI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f6/Brute_Force_Breastplate.png/revision/latest?cb=20240728121246",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item zirah coklat-emas andalan Fighter dan Tank mobilitas; pasif uniknya menumpuk Adaptive Attack, Movement Speed, serta pengurangan durasi Crowd Control setiap kali pengguna menyerang lawan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Brute Force Breastplate",
+        "alias": [
+            "Brute Force",
+            "BFB"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Oracle.png/revision/latest?cb=20240728122545",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item perisai hijau wajib bagi hero pengandalan regenerasi HP dan Shield tebal seperti Uranus, Esmeralda, atau Yu Zhong; pasif Bless-nya meningkatkan seluruh efek Shield dan pemulihan HP yang diterima sebesar 30%.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Oracle",
+        "alias": [
+            "Oracle ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a3/Guardian_Helmet.png/revision/latest?cb=20240728122738",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item helm ksatria hijau yang memberikan tambahan Max HP terbesar di dalam game; pasif Recovery-nya memulihkan HP dalam persentase besar secara terus-menerus sehingga pengguna hampir tak perlu pulang ke base.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Guardian Helmet",
+        "alias": [
+            "Sky Guardian Helmet",
+            "GH",
+            "Guardian Helmet ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/8/80/Cursed_Helmet.png/revision/latest?cb=20240728122832",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item helm api gelap pembantu clear minion dan jungling bagi Tank; pasif Burning Soul-nya terus membakar musuh di sekitar dengan Magic Damage berskala Max HP serta memangkas Magic Defense lawan di dekatnya.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Cursed Helmet",
+        "alias": [
+            "CH",
+            "Cursed Helmet ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/9/9f/Twilight_Armor.png/revision/latest?cb=20240728121419",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item zirah ungu-hitam penahan serangan ledakan tunggal raksasa seperti Aldous, Lesley, atau Brody; pasif uniknya memangkas drastis setiap serangan tunggal yang melampaui ambang batas damage tertentu.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Twilight Armor",
+        "alias": [
+            "Twilight",
+            "TA"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/d/dd/Thunder_Belt.png/revision/latest?cb=20240303143710",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item sabuk petir biru yang kini menjadi item scaling favorit Tank dan Fighter; pasif Thunderbolt-nya memicu True Damage area berskala Defense pada Basic Attack sekaligus menambah stack Hybrid Defense secara permanen tiap mengenai hero lawan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Thunder Belt",
+        "alias": [
+            "TB",
+            "Thunderbelt"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/f/f4/Queen%27s_Wings.png/revision/latest?cb=20240728123011",
+        "soal": "Kategori: Defense\n\nPetunjuk: Item sayap kelelawar merah andalan Fighter tahan banting; pasif Demonize-nya langsung memberi pengurangan damage besar serta pemotongan cooldown skill saat HP jatuh di bawah 40%, ditambah peningkatan damage seiring HP menipis.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Queen's Wings",
+        "alias": [
+            "Queen Wings",
+            "Queens Wings",
+            "QW"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/8/89/Tough_Boots.png/revision/latest?cb=20240110072337",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna hijau-coklat pemberi Magic Defense yang paling populer di turnamen; pasif Fortitude-nya mengurangi durasi seluruh efek Crowd Control dan Slow yang diterima sebesar 30%.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Tough Boots",
+        "alias": [
+            "Sepatu Magic Def",
+            "Tough Boots ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/4/4b/Warrior_Boots.png/revision/latest?cb=20210627055015",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna merah-emas pemberi Physical Defense untuk menghadapi musuh lane fisik; pasif Valor-nya menambah Physical Defense secara bertumpuk setiap kali pengguna menerima serangan fisik.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Warrior Boots",
+        "alias": [
+            "Sepatu Armor",
+            "Warrior Boots ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/5/5a/Magic_Shoes.png/revision/latest?cb=20240110072432",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna biru-ungu andalan hero yang bergantung pada kelancaran rotasi skill karena langsung memberikan tambahan 10% Cooldown Reduction.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Magic Shoes",
+        "alias": [
+            "Sepatu CD",
+            "Sepatu CDR",
+            "Magic Boots"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/1/15/Arcane_Boots.png/revision/latest?cb=20240110072249",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna ungu-emas favorit Mage burst karena langsung memberikan tambahan Magic Penetration sejak menit-menit awal pertandingan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Arcane Boots",
+        "alias": [
+            "Sepatu Penetrasi",
+            "Arcane Boots ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/0/07/Swift_Boots.png/revision/latest?cb=20210627055208",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna kuning andalan Marksman dan Fighter pengandalan Basic Attack karena langsung memberikan tambahan 15% Attack Speed.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Swift Boots",
+        "alias": [
+            "Sepatu Attack Speed",
+            "Swift Boots ML"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/1/17/Demon_Shoes.png/revision/latest?cb=20240110072404",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna merah-hitam penyelamat hero boros Mana; pasif Mysticism-nya langsung memulihkan persentase Mana setiap kali pengguna mengeliminasi minion, mendapat assist, atau mengeliminasi hero lawan.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Demon Shoes",
+        "alias": [
+            "Sepatu Mana",
+            "Demon Boots"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/mobile-legends/images/a/a4/Rapid_Boots.png/revision/latest?cb=20240110072315",
+        "soal": "Kategori: Movement\n\nPetunjuk: Sepatu berwarna emas-biru yang memberikan tambahan Movement Speed paling tinggi di antara seluruh sepatu lain sekaligus mengurangi efek Slow yang diterima, sangat cocok untuk rotasi cepat.\n\nItem Mobile Legends apakah yang dimaksud?",
+        "jawaban": "Rapid Boots",
+        "alias": [
+            "Sepatu Cepat",
+            "Rapid Boots ML"
+        ]
+    }
+]

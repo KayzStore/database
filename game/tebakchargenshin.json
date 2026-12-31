@@ -1,0 +1,926 @@
+[
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a5/Aether_Icon.png/revision/latest?cb=20260208041908",
+        "soal": "Elemen: Adaptif (Semua Elemen)\nSenjata: Sword\nWilayah: Luar Teyvat\nRarity: 5★\n\nPetunjuk: Protagonis utama yang terpisah dari saudara kembarnya oleh dewi misterius dan berkelana melintasi tujuh negara Teyvat bersama Paimon, mampu menyelaraskan elemen lewat Patung The Seven.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Traveler",
+        "alias": [
+            "Pengembara",
+            "Aether",
+            "Lumine"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/02/Amber_Wish.png/revision/latest?cb=20201119223905",
+        "soal": "Elemen: Pyro\nSenjata: Bow\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Satu-satunya Outrider aktif di Knights of Favonius sekaligus juara meluncur (gliding) Mondstadt; bertarung ditemani boneka kelinci peledak Baron Bunny.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Amber",
+        "alias": [
+            "Amber GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f4/Kaeya_Wish.png/revision/latest?cb=20231214215507",
+        "soal": "Elemen: Cryo\nSenjata: Sword\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Kapten Kavaleri Knights of Favonius berpenutup mata sebelah yang cerdas, gemar menggoda orang lain, dan diam-diam menyimpan garis keturunan klan Alberich asal Khaenri'ah.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kaeya",
+        "alias": [
+            "Kaeya Alberich"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/9a/Lisa_Wish.png/revision/latest?cb=20231214215912",
+        "soal": "Elemen: Electro\nSenjata: Catalyst\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Pustakawati Knights of Favonius yang santai dan sangat membenci keterlambatan pengembalian buku; dulunya merupakan penyihir paling jenius di Akademiya Sumeru dalam 200 tahun.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Lisa",
+        "alias": [
+            "Lisa Minci"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/1a/Barbara_Wish.png/revision/latest?cb=20231214214322",
+        "soal": "Elemen: Hydro\nSenjata: Catalyst\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Diakonis Gereja Favonius sekaligus idola pop kesayangan warga Mondstadt yang merupakan adik kandung Jean; cincin musik airnya memulihkan HP tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Barbara",
+        "alias": [
+            "Barbara Pegg"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/c4/Razor_Wish.png/revision/latest?cb=20231214220515",
+        "soal": "Elemen: Electro\nSenjata: Claymore\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Remaja berambut perak yang dibesarkan oleh kawanan serigala di Wolvendom; saat Elemental Burst aktif, roh serigala petir muncul di punggungnya untuk menyerang bersama.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Razor",
+        "alias": [
+            "Razor GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/6e/Fischl_Wish.png/revision/latest?cb=20231214215020",
+        "soal": "Elemen: Electro\nSenjata: Bow\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Penyelidik Adventurers' Guild yang menyebut dirinya Putri dari dunia lain dengan gaya bicara dramatis; selalu ditemani burung gagak petir bernama Oz yang menerjemahkan ucapannya.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Fischl",
+        "alias": [
+            "Amy",
+            "Prinzessin der Verurteilung"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/88/Bennett_Wish.png/revision/latest?cb=20231214214450",
+        "soal": "Elemen: Pyro\nSenjata: Sword\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Petualang muda super sial yang seluruh anggota regu petualangannya selalu mengundurkan diri; meski nasibnya selalu malang, lingkaran Elemental Burst miliknya memberi pemulihan HP dan bonus ATK raksasa.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Bennett",
+        "alias": [
+            "Benny",
+            "Bennet"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/90/Noelle_Wish.png/revision/latest?cb=20231214220409",
+        "soal": "Elemen: Geo\nSenjata: Claymore\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Pelayan berzirah di markas Knights of Favonius yang sangat rajin dan bermimpi lulus ujian menjadi ksatria resmi; mampu menciptakan perisai Geo serta memanjangkan pedangnya menjadi raksasa.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Noelle",
+        "alias": [
+            "Noel"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/68/Sucrose_Wish.png/revision/latest?cb=20231214220727",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Asisten alkemis pemalu di bawah bimbingan Albedo yang terobsesi pada bio-alkimia; melempar ramuan angin untuk mengumpulkan musuh dan membagikan Elemental Mastery ke tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Sucrose",
+        "alias": [
+            "Sucrose GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/e7/Jean_Wish.png/revision/latest?cb=20231215201156",
+        "soal": "Elemen: Anemo\nSenjata: Sword\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Acting Grand Master Knights of Favonius bergelar Dandelion Knight yang pekerja keras; mampu menerbangkan musuh dengan pedang angin dan memulihkan HP seluruh tim seketika.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Jean",
+        "alias": [
+            "Jean Gunnhildr"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/4d/Diluc_Wish.png/revision/latest?cb=20231214214809",
+        "soal": "Elemen: Pyro\nSenjata: Claymore\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Pemilik Dawn Winery terkaya di Mondstadt yang diam-diam beraksi di malam hari sebagai pahlawan bertopeng Darknight Hero; Elemental Burst-nya meluncurkan burung phoenix api raksasa.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Diluc",
+        "alias": [
+            "Diluc Ragnvindr"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/db/Mona_Wish.png/revision/latest?cb=20201119223928",
+        "soal": "Elemen: Hydro\nSenjata: Catalyst\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Ahli astrologi brilian namun selalu kehabisan Mora untuk membayar sewa rumah; dapat meluncur cepat sebagai pusaran air dan menjebak musuh di dalam gelembung bintang penambah damage.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Mona",
+        "alias": [
+            "Mona Megistus"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/ff/Venti_Wish.png/revision/latest?cb=20231214220929",
+        "soal": "Elemen: Anemo\nSenjata: Bow\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Penyair jalanan pecinta anggur apel yang sangat alergi kucing namun sebenarnya adalah Archon Kebebasan; panah pusaran anginnya menyedot semua musuh kecil ke satu titik.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Venti",
+        "alias": [
+            "Barbatos"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f4/Klee_Wish.png/revision/latest?cb=20231214215745",
+        "soal": "Elemen: Pyro\nSenjata: Catalyst\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Spark Knight cilik super ceria putri penyihir Alice yang sering dikurung di ruang isolasi karena gemar memancing ikan memakai bom Jumpy Dumpty.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Klee",
+        "alias": [
+            "Klee GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a1/Diona_Wish.png/revision/latest?cb=20231214214847",
+        "soal": "Elemen: Cryo\nSenjata: Bow\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Bartender cilik bertelinga kucing di kedai Cat's Tail yang berniat menghancurkan industri minuman keras Mondstadt, sialnya racikan aneh apa pun yang ia buat selalu terasa sangat lezat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Diona",
+        "alias": [
+            "Diona Katzlein"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/8f/Albedo_Wish.png/revision/latest?cb=20231214213308",
+        "soal": "Elemen: Geo\nSenjata: Sword\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Kepala Alkemis sekaligus Kapten Tim Investigasi Knights of Favonius bergelar Pangeran Kapur; manusia buatan alkimia dari Dragonspine yang menempatkan bunga Geo pemantul damage area.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Albedo",
+        "alias": [
+            "Kreideprinz"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/49/Eula_Wish.png/revision/latest?cb=20240525000630",
+        "soal": "Elemen: Cryo\nSenjata: Claymore\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Kapten Reconnaissance Company dari klan bangsawan Lawrence yang selalu mengucapkan sumpah 'balas dendam'; Elemental Burst-nya mengisi pedang cahaya yang meledak dengan Physical Damage masif.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Eula",
+        "alias": [
+            "Eula Lawrence"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/71/Rosaria_Wish.png/revision/latest?cb=20210406175639",
+        "soal": "Elemen: Cryo\nSenjata: Polearm\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Biarawati misterius Gereja Favonius yang selalu bolos paduan suara dan berpatroli di malam hari untuk melindungi Mondstadt dari balik bayangan menggunakan tombak es.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Rosaria",
+        "alias": [
+            "Rosaria GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/43/Mika_Wish.png/revision/latest?cb=20231214220102",
+        "soal": "Elemen: Cryo\nSenjata: Polearm\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Pemeta jalur muda pemalu dari tim ekspedisi Knights of Favonius yang bertarung memadukan tombak, busur silang, dan buku catatan demi meningkatkan kecepatan serang serta memulihkan tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Mika",
+        "alias": [
+            "Mika Schmidt"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/65/Dahlia_Wish.png/revision/latest?cb=20250618025615",
+        "soal": "Elemen: Hydro\nSenjata: Sword\nWilayah: Mondstadt\nRarity: 4★\n\nPetunjuk: Diakon Gereja Favonius sekaligus pembawa pesan sang Archon Anemo yang berpenampilan modis dan ceria; melindungi rekan setim dengan perisai Hydro serta meningkatkan kecepatan serang.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Dahlia",
+        "alias": [
+            "Dahlia GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a3/Durin_Wish.png/revision/latest?cb=20251204124550",
+        "soal": "Elemen: Pyro\nSenjata: Sword\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Naga yang terlahir kembali ke wujud manusia lewat alkimia di Mondstadt dengan keterkaitan erat pada Dragonspine, Albedo, dan penyihir Hexenzirkel; memadukan serangan api naga yang kuat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Durin",
+        "alias": [
+            "Durin GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/85/Varka_Wish.png/revision/latest?cb=20260225074015",
+        "soal": "Elemen: Anemo\nSenjata: Claymore\nWilayah: Mondstadt\nRarity: 5★\n\nPetunjuk: Grand Master legendaris Knights of Favonius penyandang gelar Ksatria Angin Utara yang memimpin ekspedisi besar Mondstadt; pendekar bertubuh gagah yang dikenal sebagai salah satu petarung terkuat manusia.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Varka",
+        "alias": [
+            "Knight of Boreas"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/be/Xiangling_Wish.png/revision/latest?cb=20231214221004",
+        "soal": "Elemen: Pyro\nSenjata: Polearm\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Koki muda bersemangat dari Restoran Wanmin yang suka mencoba bahan masakan aneh; ditemani beruang kecil Guoba dan terkenal dengan roda api Pyronado yang berputar mengelilingi karakter.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Xiangling",
+        "alias": [
+            "Xiangling GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/33/Beidou_Wish.png/revision/latest?cb=20231214214414",
+        "soal": "Elemen: Electro\nSenjata: Claymore\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Kapten armada laut Crux yang pernah menebas monster laut raksasa Haishan tanpa Vision; terkenal lewat skill menangkis serangan lawan lalu membalasnya dengan tebasan petir dahsyat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Beidou",
+        "alias": [
+            "Beidou GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/89/Xingqiu_Wish.png/revision/latest?cb=20231214221051",
+        "soal": "Elemen: Hydro\nSenjata: Sword\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Putra kedua serikat dagang Feiyun yang kutu buku dan penerus seni pedang Guhua; Elemental Burst-nya memanggil pedang-pedang hujan yang terus meluncur tiap kali serangan dasar dilancarkan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Xingqiu",
+        "alias": [
+            "Xingqiu GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/90/Ningguang_Wish.png/revision/latest?cb=20231214220333",
+        "soal": "Elemen: Geo\nSenjata: Catalyst\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Pemilik istana melayang Jade Chamber sekaligus Tianquan dari Liyue Qixing; wanita terkaya di Liyue yang menembakkan permata kristal dan mendirikan tirai giok penghalang proyektil.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Ningguang",
+        "alias": [
+            "Ningguang GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/48/Chongyun_Wish.png/revision/latest?cb=20231214214618",
+        "soal": "Elemen: Cryo\nSenjata: Claymore\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Pengusir roh muda yang memiliki energi Yang berlebih sehingga roh jahat selalu kabur sebelum sempat ia temui; menciptakan area es yang mengubah serangan senjata jarak dekat menjadi Cryo.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Chongyun",
+        "alias": [
+            "Chongyun GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/bb/Qiqi_Wish.png/revision/latest?cb=20231214220429",
+        "soal": "Elemen: Cryo\nSenjata: Sword\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Zombi kecil pelupa yang bekerja mengumpulkan tanaman obat di Bubu Pharmacy dan selalu mencatat segala hal di buku kecil; sangat menyukai susu kelapa (Cocogoat).\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Qiqi",
+        "alias": [
+            "Qiqi GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/ac/Keqing_Wish.png/revision/latest?cb=20231214215649",
+        "soal": "Elemen: Electro\nSenjata: Sword\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Yuheng dari Liyue Qixing yang percaya manusia harus mandiri tanpa bergantung pada para dewa; sangat lincah melempar jepit petir untuk berteleportasi dan menebas area luas dalam sekejap.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Keqing",
+        "alias": [
+            "Keqing GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/20/Zhongli_Wish.png/revision/latest?cb=20231214212714",
+        "soal": "Elemen: Geo\nSenjata: Polearm\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Konsultan Wangsheng Funeral Parlor yang berwawasan sangat luas namun selalu lupa membawa uang; sebenarnya adalah Archon Geo yang terkenal dengan perisai terkuat dan hujan meteor batu.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Zhongli",
+        "alias": [
+            "Morax",
+            "Rex Lapis"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/03/Xinyan_Wish.png/revision/latest?cb=20231214221112",
+        "soal": "Elemen: Pyro\nSenjata: Claymore\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Satu-satunya musisi rock 'n' roll di Pelabuhan Liyue yang mengguncang panggung dengan gitar berapi sambil menciptakan perisai api dan ledakan panggung Physical-Pyro.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Xinyan",
+        "alias": [
+            "Xinyan GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f5/Ganyu_Wish.png/revision/latest?cb=20231214215252",
+        "soal": "Elemen: Cryo\nSenjata: Bow\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Sekretaris umum Paviliun Yuehai berdarah setengah manusia dan setengah Adeptus Qilin; terkenal lewat tembakan panah bermuatan dua tingkat yang meledak menjadi serpihan es area luas.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Ganyu",
+        "alias": [
+            "Ganyu GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/46/Xiao_Wish.png/revision/latest?cb=20231214221022",
+        "soal": "Elemen: Anemo\nSenjata: Polearm\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Satu-satunya Yaksha pelindung Liyue yang tersisa dan mengemban sumpah membasmi iblis; mengenakan topeng iblis saat Elemental Burst untuk melompat tinggi dan terus melakukan Plunging Attack.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Xiao",
+        "alias": [
+            "Alatus",
+            "Vigilant Yaksha"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/b2/Hu_Tao_Wish.png/revision/latest?cb=20231214215404",
+        "soal": "Elemen: Pyro\nSenjata: Polearm\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Direktur ke-77 Wangsheng Funeral Parlor yang jenaka dan suka memberi promo peti mati; mengorbankan sebagian HP-nya untuk meningkatkan ATK secara masif dan menghajar lawan dengan hantu api.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Hu Tao",
+        "alias": [
+            "Hutao"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/38/Yanfei_Wish.png/revision/latest?cb=20231214221149",
+        "soal": "Elemen: Pyro\nSenjata: Catalyst\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Penasihat hukum ternama di Pelabuhan Liyue berdarah setengah binatang bercahaya; mengumpulkan Scarlet Seal lewat serangan biasa lalu menjatuhkan stempel api raksasa ke kepala musuh.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yanfei",
+        "alias": [
+            "Yanfei GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/89/Shenhe_Wish.png/revision/latest?cb=20231214220640",
+        "soal": "Elemen: Cryo\nSenjata: Polearm\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Keturunan pengusir roh yang dibesarkan para Adeptus di gunung dan diikat tali merah penahan sifat dinginnya; memberikan bonus damage besar bagi seluruh serangan Cryo rekan setim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Shenhe",
+        "alias": [
+            "Shenhe GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/48/Yun_Jin_Wish.png/revision/latest?cb=20231214221307",
+        "soal": "Elemen: Geo\nSenjata: Polearm\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Direktur sekaligus penyanyi utama grup opera Yun-Han yang selalu tampil anggun di panggung; Elemental Burst-nya mengibarkan bendera opera yang mendongkrak damage Normal Attack rekan setim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yun Jin",
+        "alias": [
+            "Yunjin"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/d8/Yelan_Wish.png/revision/latest?cb=20231214221239",
+        "soal": "Elemen: Hydro\nSenjata: Bow\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Perwira intelijen misterius di bawah Kementerian Urusan Sipil Liyue yang berlari super cepat mengikat musuh dengan benang cahaya dan memanggil dadu air penembak serangan terkoordinasi.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yelan",
+        "alias": [
+            "Yelan GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/76/Yaoyao_Wish.png/revision/latest?cb=20231214221201",
+        "soal": "Elemen: Dendro\nSenjata: Polearm\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Murid termuda Streetward Rambler yang sangat dewasa melampaui usianya; melempar boneka kelinci mekanik Yuegui yang melempar lobak Dendro untuk menyerang musuh sekaligus memulihkan tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yaoyao",
+        "alias": [
+            "Yao Yao"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Baizhu_Wish.png/revision/latest?cb=20231214214302",
+        "soal": "Elemen: Dendro\nSenjata: Catalyst\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Pemilik Bubu Pharmacy bertubuh lemah yang selalu ditemani ular putih berbicara bernama Changsheng; menyembuhkan seluruh tim secara konsisten sambil memberi perisai Dendro berkala.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Baizhu",
+        "alias": [
+            "Baizhu GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0c/Xianyun_Wish.png/revision/latest?cb=20240131024715",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Adeptus pencipta mekanisme ulung dari Gunung Aocang yang turun ke Pelabuhan Liyue dalam wujud wanita berkacamata; melompat tiga kali di udara dan memungkinkan semua rekan tim melakukan Plunging Attack tinggi.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Xianyun",
+        "alias": [
+            "Cloud Retainer"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/98/Gaming_Wish.png/revision/latest?cb=20240131025251",
+        "soal": "Elemen: Pyro\nSenjata: Claymore\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Pengawal transportasi Sword and Strongbox sekaligus penari Wushou (barongsai) penuh semangat dari Chenyu Vale; ditemani singa kecil Man Chai untuk melakukan lompatan hantaman Pyro berulang.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Gaming",
+        "alias": [
+            "Ga Ming"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/cb/Lan_Yan_Wish.png/revision/latest?cb=20250124131305",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Liyue\nRarity: 4★\n\nPetunjuk: Perajin anyaman rotan ceria asal Chenyu Vale yang melempar cincin senjata Feiyun Ring dan menciptakan perisai Anemo kuat yang mampu menyerap elemen lawan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Lan Yan",
+        "alias": [
+            "Lanyan"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0b/Zibai_Wish.png/revision/latest?cb=20260205111420",
+        "soal": "Elemen: Geo\nSenjata: Sword\nWilayah: Liyue\nRarity: 5★\n\nPetunjuk: Adeptus Kuda Putih legendaris dari kisah kuno Liyue yang akhirnya hadir sebagai karakter playable saat Lantern Rite; bertarung anggun dengan pedang Geo serta reaksi khusus berbasis kristal.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Zibai",
+        "alias": [
+            "Zibai GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/1e/Kaedehara_Kazuha_Wish.png/revision/latest?cb=20231214215446",
+        "soal": "Elemen: Anemo\nSenjata: Sword\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Samurai pengembara dari klan bangsawan yang jatuh dan bergabung dengan armada Crux; melompat ke udara sambil menyedot musuh lalu menciptakan tebasan pusaran daun maple penambah Elemental DMG.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kaedehara Kazuha",
+        "alias": [
+            "Kazuha"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Kamisato_Ayaka_Wish.png/revision/latest?cb=20231214215531",
+        "soal": "Elemen: Cryo\nSenjata: Sword\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Putri Klan Kamisato bergelar Shirasagi Himegimi yang anggun; meluncur di bawah tanah sebagai arus es lalu melepaskan badai salju berputar yang menebas musuh beku puluhan kali.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kamisato Ayaka",
+        "alias": [
+            "Ayaka"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/34/Yoimiya_Wish.png/revision/latest?cb=20231214221255",
+        "soal": "Elemen: Pyro\nSenjata: Bow\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Pemilik toko kembang api Naganohara yang super ramah dan dijuluki Ratu Festival Musim Panas; meluncurkan rentetan panah api super cepat dari jarak aman.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yoimiya",
+        "alias": [
+            "Yoimiya GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/da/Sayu_Wish.png/revision/latest?cb=20231214220617",
+        "soal": "Elemen: Anemo\nSenjata: Claymore\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Ninja mungil anggota Shuumatsuban berjubah mujina yang terobsesi tidur agar cepat tinggi; dapat menggulung diri menjadi bola angin yang menggelinding super cepat menabrak musuh.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Sayu",
+        "alias": [
+            "Sayu GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a0/Raiden_Shogun_Wish.png/revision/latest?cb=20241010115901",
+        "soal": "Elemen: Electro\nSenjata: Polearm\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Penguasa Keabadian di Inazuma yang terkenal mencabut pedang petir Musou no Hitotachi langsung dari dadanya; memulihkan energi seluruh anggota tim sambil menebas musuh dengan pedang Electro.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Raiden Shogun",
+        "alias": [
+            "Raiden",
+            "Ei",
+            "Baal",
+            "Beelzebul"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/c7/Kujou_Sara_Wish.png/revision/latest?cb=20231214215801",
+        "soal": "Elemen: Electro\nSenjata: Bow\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Jenderal Tengu setia Tenryou Commission yang sangat terobsesi dengan angka lima; meninggalkan bulu gagak petir yang meledak untuk memberi bonus ATK serta Electro CRIT DMG besar.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kujou Sara",
+        "alias": [
+            "Sara"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/18/Sangonomiya_Kokomi_Wish.png/revision/latest?cb=20231214220601",
+        "soal": "Elemen: Hydro\nSenjata: Catalyst\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Pendeta Agung Pulau Watatsumi sekaligus ahli strategi militer; memiliki CRIT Rate negatif namun sangat unggul dalam pemulihan HP lewat ubur-ubur Bake-Kurage dan mampu berjalan di atas air saat Burst.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Sangonomiya Kokomi",
+        "alias": [
+            "Kokomi"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a7/Thoma_Wish.png/revision/latest?cb=20231214220847",
+        "soal": "Elemen: Pyro\nSenjata: Polearm\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Pengurus rumah tangga Klan Kamisato asal Mondstadt yang ramah dan jago bersih-bersih; menciptakan perisai Pyro bertumpuk yang menembakkan gelombang api setiap kali rekan setim menyerang.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Thoma",
+        "alias": [
+            "Thoma GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/b4/Arataki_Itto_Wish.png/revision/latest?cb=20231214214207",
+        "soal": "Elemen: Geo\nSenjata: Claymore\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Pemimpin geng Arataki bertanduk oni yang berisik, suka adu kumbang Onikabuto, dan selalu ditemani banteng kecil Ushi; menghajar musuh dengan kombo gada batu raksasa bertenaga DEF.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Arataki Itto",
+        "alias": [
+            "Itto"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/25/Gorou_Wish.png/revision/latest?cb=20231214215314",
+        "soal": "Elemen: Geo\nSenjata: Bow\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Jenderal bertelinga anjing pasukan perlawanan Pulau Watatsumi yang setia dan sering panik saat digoda Guuji Kuil Narukami; mengibarkan panji perang yang memperkuat DEF dan Geo DMG seluruh tim Geo.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Gorou",
+        "alias": [
+            "Gorou GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/27/Yae_Miko_Wish.png/revision/latest?cb=20231214212731",
+        "soal": "Elemen: Electro\nSenjata: Catalyst\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Guuji Kuil Agung Narukami sekaligus pemimpin rumah penerbitan novel ringan terbesar di Inazuma; siluman rubah cerdik yang memasang tiga menara Sesshou Sakura penyambar petir otomatis.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yae Miko",
+        "alias": [
+            "Miko",
+            "Yae"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/c/cf/Kamisato_Ayato_Wish.png/revision/latest?cb=20231214215554",
+        "soal": "Elemen: Hydro\nSenjata: Sword\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Kepala Klan Kamisato sekaligus pemimpin Yashiro Commission yang gemar minum boba; meninggalkan klon air lalu menebas cepat beruntun memakai pedang air di tengah hujan bunga kamelia.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kamisato Ayato",
+        "alias": [
+            "Ayato"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/b/b8/Kuki_Shinobu_Wish.png/revision/latest?cb=20231214215822",
+        "soal": "Elemen: Electro\nSenjata: Sword\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Wakil pemimpin geng Arataki bertopeng yang selalu membereskan kekacauan bosnya dan punya banyak sertifikat profesi; cincin petirnya memulihkan HP sekaligus menjadi pemicu Hyperbloom terbaik.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kuki Shinobu",
+        "alias": [
+            "Shinobu",
+            "Kuki"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/09/Shikanoin_Heizou_Wish.png/revision/latest?cb=20231214220707",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Detektif jenius eksentrik dari Tenryou Commission yang lebih mengandalkan intuisi; menjadi pengguna Catalyst pertama yang bertarung jarak dekat memakai pukulan dan tendangan angin.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Shikanoin Heizou",
+        "alias": [
+            "Heizou"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/5e/Kirara_Wish.png/revision/latest?cb=20231214215723",
+        "soal": "Elemen: Dendro\nSenjata: Sword\nWilayah: Inazuma\nRarity: 4★\n\nPetunjuk: Kurir perusahaan pengiriman Komaniya Express berwujud siluman nekomata berekor dua; dapat berubah menjadi kotak kardus kucing lincah yang memanjat tebing dan menabrak musuh.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kirara",
+        "alias": [
+            "Kirara GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/32/Yumemizuki_Mizuki_Wish.png/revision/latest?cb=20250212083556",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Inazuma\nRarity: 5★\n\nPetunjuk: Psikolog klinis berwujud siluman baku pemakan mimpi buruk sekaligus pemegang saham Aisa Bathhouse; melayang anggun menciptakan pusaran Swirl dan memulihkan tim lewat camilan mimpi.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Yumemizuki Mizuki",
+        "alias": [
+            "Mizuki"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/5e/Tighnari_Wish.png/revision/latest?cb=20231214220907",
+        "soal": "Elemen: Dendro\nSenjata: Bow\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: Penjaga Hutan Utama di Avidya Forest bertelinga rubah fennec yang tegas mengajar Collei; panah bermuatan penuhnya memecah menjadi anak panah pelacak otomatis yang cepat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Tighnari",
+        "alias": [
+            "Tighnari GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/6b/Collei_Wish.png/revision/latest?cb=20231214214656",
+        "soal": "Elemen: Dendro\nSenjata: Bow\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Penjaga hutan magang yang ceria dan merupakan sahabat dekat Amber; melemparkan bumerang daun Dendro serta memanggil boneka kucing Cuilein-Anbar yang melompat-lompat di arena.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Collei",
+        "alias": [
+            "Collei GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/05/Dori_Wish.png/revision/latest?cb=20231214214907",
+        "soal": "Elemen: Electro\nSenjata: Claymore\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Pedagang pasar gelap pemilik Istana Alcazarzaray yang sangat terobsesi dengan Mora; memanggil Jin dari lampu ajaib yang menyambungkan tali listrik pemulih HP dan energi.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Dori",
+        "alias": [
+            "Dori Sangemah Bay"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/1a/Cyno_Wish.png/revision/latest?cb=20231214214714",
+        "soal": "Elemen: Electro\nSenjata: Polearm\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: General Mahamatra di Akademiya Sumeru yang sangat gemar bermain Genius Invokation TCG dan melontarkan lelucon garing; berubah ke mode cakar petir berkecepatan tinggi saat Burst aktif.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Cyno",
+        "alias": [
+            "Cyno GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/01/Candace_Wish.png/revision/latest?cb=20231214214525",
+        "soal": "Elemen: Hydro\nSenjata: Polearm\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Pelindung Desa Aaru bermata heterokromia keturunan Raja Deshret yang bertarung memakai tombak dan perisai; mampu menangkis serangan dan memberi infusi Hydro pada senjata jarak dekat tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Candace",
+        "alias": [
+            "Candace GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/8e/Nilou_Wish.png/revision/latest?cb=20231214220309",
+        "soal": "Elemen: Hydro\nSenjata: Sword\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: Penari bintang Teater Zubayr berambut merah yang anggun; apabila tim hanya berisi karakter Hydro dan Dendro, pasif uniknya mengubah reaksi Bloom menjadi Bountiful Core yang meledak cepat dan masif.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Nilou",
+        "alias": [
+            "Nilou GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/05/Nahida_Wish.png/revision/latest?cb=20241010120048",
+        "soal": "Elemen: Dendro\nSenjata: Catalyst\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: Archon Kebijaksanaan yang sempat dikurung selama 500 tahun di Sanctuary of Surasthana; memindai dan menautkan musuh lewat bingkai foto di udara lalu membuka kuil raksasa penambah buff.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Nahida",
+        "alias": [
+            "Kusanali",
+            "Lesser Lord Kusanali",
+            "Buer"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/ea/Layla_Wish.png/revision/latest?cb=20231214215857",
+        "soal": "Elemen: Cryo\nSenjata: Sword\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Mahasiswi astronomi Rtawahist yang selalu kurang tidur dan berjalan dalam tidur; menciptakan perisai bintang tidur lelap yang terus menembakkan bintang es kecil ke arah musuh.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Layla",
+        "alias": [
+            "Layla GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/d7/Wanderer_Wish.png/revision/latest?cb=20231214220945",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: Boneka ciptaan dewa Inazuma yang pernah menjadi Harbinger ke-6 sebelum menghapus masa lalunya di Irminsul; mampu melayang bebas di udara sambil menembakkan bilah angin super cepat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Wanderer",
+        "alias": [
+            "Scaramouche",
+            "Scara",
+            "Kunikuzushi",
+            "Balladeer",
+            "Hat Guy"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/3a/Faruzan_Wish.png/revision/latest?cb=20231214214958",
+        "soal": "Elemen: Anemo\nSenjata: Bow\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Peneliti mekanisme kuno dari Haravatat yang sempat terjebak di reruntuhan selama 100 tahun dan suka dipanggil 'Madam'; pendukung utama tim Anemo yang menurunkan Anemo RES musuh.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Faruzan",
+        "alias": [
+            "Madam Faruzan"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/90/Alhaitham_Wish.png/revision/latest?cb=20231214213526",
+        "soal": "Elemen: Dendro\nSenjata: Sword\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: Juru tulis Akademiya yang sangat rasional dan pernah menjadi Acting Grand Sage; bertarung menggunakan dua pedang serta cermin cahaya Chisel-Light Mirror yang menembakkan proyeksi Dendro.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Alhaitham",
+        "alias": [
+            "Al Haitham",
+            "Haitham"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0f/Dehya_Wish.png/revision/latest?cb=20231214214740",
+        "soal": "Elemen: Pyro\nSenjata: Claymore\nWilayah: Sumeru\nRarity: 5★\n\nPetunjuk: Tentara bayaran Eremite berjuluk Flame-Mane yang sangat setia melindungi Dunyarzad; menyerap sebagian damage yang diterima rekan setim lalu memulihkan HP sendiri saat kritis.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Dehya",
+        "alias": [
+            "Dehya GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/39/Kaveh_Wish.png/revision/latest?cb=20231214215626",
+        "soal": "Elemen: Dendro\nSenjata: Claymore\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Arsitek jenius perancang Istana Alcazarzaray yang terlilit utang dan menumpang di rumah Alhaitham; membawa koper pintar Mehrak untuk meledakkan inti Dendro secara instan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kaveh",
+        "alias": [
+            "Kaveh GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/2b/Sethos_Wish.png/revision/latest?cb=20240605022507",
+        "soal": "Elemen: Electro\nSenjata: Bow\nWilayah: Sumeru\nRarity: 4★\n\nPetunjuk: Pewaris Temple of Silence dari gurun pasir Sumeru yang menyayangi Cyno; dapat mengorbankan energi Elemental Burst-nya untuk langsung mempercepat panah petir penembus barisan musuh.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Sethos",
+        "alias": [
+            "Sethos GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f9/Lyney_Wish.png/revision/latest?cb=20231214220030",
+        "soal": "Elemen: Pyro\nSenjata: Bow\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Pesulap papan atas Opera Epiclese sekaligus anggota House of the Hearth; panah bermuatan duanya memanggil topi kucing Grin-Malkin yang meledak dan bisa berubah jadi kucing raksasa.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Lyney",
+        "alias": [
+            "Lyney GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/e0/Lynette_Wish.png/revision/latest?cb=20231214220012",
+        "soal": "Elemen: Anemo\nSenjata: Sword\nWilayah: Fontaine\nRarity: 4★\n\nPetunjuk: Asisten sulap berwajah datar bertelinga dan berekor kucing yang merupakan adik kembar Lyney; melesat cepat menembus musuh dan memanggil kotak kucing raksasa Bogglecat Box yang mengejek lawan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Lynette",
+        "alias": [
+            "Lynette GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/1b/Freminet_Wish.png/revision/latest?cb=20231214215154",
+        "soal": "Elemen: Cryo\nSenjata: Claymore\nWilayah: Fontaine\nRarity: 4★\n\nPetunjuk: Penyelam pemalu dari House of the Hearth yang selalu ditemani penguin mekanik Pers; bertarung memakai tekanan pengukur Pers yang menghasilkan Physical atau Cryo Damage besar.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Freminet",
+        "alias": [
+            "Freminet GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/38/Neuvillette_Wish.png/revision/latest?cb=20230927122228",
+        "soal": "Elemen: Hydro\nSenjata: Catalyst\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Iudex (Hakim Agung) Fontaine yang sebenarnya adalah reinkarnasi Sovereign Naga Hydro; menyerap tetesan air untuk menembakkan semburan air tekanan tinggi lurus yang menyapu arena.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Neuvillette",
+        "alias": [
+            "Neuvi",
+            "Neuvillete"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/e2/Wriothesley_Wish.png/revision/latest?cb=20231220022622",
+        "soal": "Elemen: Cryo\nSenjata: Catalyst\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Pengelola Benteng Meropide bergelar Duke yang gemar minum teh; bertarung jarak dekat menggunakan sarung tangan besi bertenaga es dengan tinju kombo cepat dan hantaman uppercut.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Wriothesley",
+        "alias": [
+            "Wrio",
+            "Wriotesley"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/51/Furina_Wish.png/revision/latest?cb=20231108031329",
+        "soal": "Elemen: Hydro\nSenjata: Sword\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Mantan bintang panggung yang selama 500 tahun memerankan Archon Hydro demi menyelamatkan Fontaine dari ramalan banjir; memanggil tiga makhluk air Salon Solitaire sambil mengumpulkan Fanfare.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Furina",
+        "alias": [
+            "Focalors",
+            "Furina de Fontaine"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/5b/Charlotte_Wish.png/revision/latest?cb=20231108031307",
+        "soal": "Elemen: Cryo\nSenjata: Catalyst\nWilayah: Fontaine\nRarity: 4★\n\nPetunjuk: Jurnalis penuh semangat dari surat kabar The Steambird yang selalu memburu berita eksklusif; memotret musuh menggunakan kamera Monsieur Verite untuk memberi tanda es dan memulihkan seluruh tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Charlotte",
+        "alias": [
+            "Charlotte GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/87/Navia_Wish.png/revision/latest?cb=20231220022233",
+        "soal": "Elemen: Geo\nSenjata: Claymore\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Presiden Spina di Rosula yang ceria dan gemar memanggang makaron; mengumpulkan pecahan Crystallize menjadi peluru untuk ditembakkan lewat payung meriam Gunbrella dan panggilan artileri.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Navia",
+        "alias": [
+            "Navia Caspar"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/2f/Chevreuse_Wish.png/revision/latest?cb=20240109210200",
+        "soal": "Elemen: Pyro\nSenjata: Polearm\nWilayah: Fontaine\nRarity: 4★\n\nPetunjuk: Kapten Pasukan Patroli Khusus Fontaine yang membawa senapan musket; apabila tim hanya berisi karakter Pyro dan Electro, ia memberi buff masif untuk reaksi Overload.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Chevreuse",
+        "alias": [
+            "Chevy",
+            "Chevreuse GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/9e/Chiori_Wish.png/revision/latest?cb=20240313020133",
+        "soal": "Elemen: Geo\nSenjata: Sword\nWilayah: Fontaine / Inazuma\nRarity: 5★\n\nPetunjuk: Perancang busana ternama asal Inazuma pemilik butik Chioriya di Fontaine yang bertarung memakai dua pedang sekaligus serta memanggil boneka mekanik Tamoto penebas lawan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Chiori",
+        "alias": [
+            "Chiori GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/7d/Arlecchino_Wish.png/revision/latest?cb=20240424055957",
+        "soal": "Elemen: Pyro\nSenjata: Polearm\nWilayah: Snezhnaya / Fontaine\nRarity: 5★\n\nPetunjuk: Fatui Harbinger peringkat ke-4 pemimpin House of the Hearth yang bertarung memakai sabit api merah; memanfaatkan mekanik Bond of Life untuk mengubah serangan dasarnya menjadi Pyro mematikan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Arlecchino",
+        "alias": [
+            "The Knave",
+            "Peruere",
+            "Father"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f5/Clorinde_Wish.png/revision/latest?cb=20240605022019",
+        "soal": "Elemen: Electro\nSenjata: Sword\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Champion Duelist tak terkalahkan di Fontaine yang mengombinasikan pistol flintlock dengan pedang anggar; menumpuk lalu membersihkan Bond of Life untuk meluncur menembus musuh secepat kilat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Clorinde",
+        "alias": [
+            "Clorinde GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/25/Sigewinne_Wish.png/revision/latest?cb=20240625102001",
+        "soal": "Elemen: Hydro\nSenjata: Bow\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Kepala perawat Benteng Meropide keturunan Melusine berpenampilan manusia; menembakkan gelembung pemantul penangkap musuh dan memulihkan seluruh tim sambil memperkuat damage skill off-field.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Sigewinne",
+        "alias": [
+            "Sigewinne GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/5c/Emilie_Wish.png/revision/latest?cb=20240806102508",
+        "soal": "Elemen: Dendro\nSenjata: Polearm\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Peracik parfum ternama Fontaine yang juga membantu penyelidikan forensik; memasang botol Lumidouce Case yang naik level dan menembakkan serangan Dendro kuat saat musuh terkena Burning.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Emilie",
+        "alias": [
+            "Emilie GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/8/82/Escoffier_Wish.png/revision/latest?cb=20250507054932",
+        "soal": "Elemen: Cryo\nSenjata: Polearm\nWilayah: Fontaine\nRarity: 5★\n\nPetunjuk: Mantan Kepala Koki legendaris Hotel Debord yang perfeksionis soal rasa masakan; memanggil alat masak mekanik penyembur es yang menurunkan Cryo & Hydro RES musuh secara drastis sekaligus menyembuhkan tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Escoffier",
+        "alias": [
+            "Escoffier GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/14/Mualani_Wish.png/revision/latest?cb=20240828061028",
+        "soal": "Elemen: Hydro\nSenjata: Catalyst\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Pemandu wisata ceria dari suku People of the Springs yang berselancar di atas papan hiu Sharky; menandai musuh saat meluncur lalu menggigit target dengan ledakan Vaporize raksasa.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Mualani",
+        "alias": [
+            "Mualani GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/59/Kinich_Wish.png/revision/latest?cb=20240917124526",
+        "soal": "Elemen: Dendro\nSenjata: Claymore\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Pemburu Saurian dari suku Scions of the Canopy yang ditemani naga piksel cerewet bernama Ajaw; mengaitkan musuh dengan tali untuk berputar menembakkan meriam Dendro.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kinich",
+        "alias": [
+            "Kinich GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/5/5c/Kachina_Wish.png/revision/latest?cb=20240828061621",
+        "soal": "Elemen: Geo\nSenjata: Polearm\nWilayah: Natlan\nRarity: 4★\n\nPetunjuk: Prajurit muda pantang menyerah dari suku Children of Echoes yang menunggangi kendaraan bor kecil bernama Turbo Twirly untuk melompat menghentak tanah dan memanjat tebing.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Kachina",
+        "alias": [
+            "Kachina GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/08/Xilonen_Wish.png/revision/latest?cb=20241009114824",
+        "soal": "Elemen: Geo\nSenjata: Sword\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Penempa Nama Kuno sekaligus DJ sepatu roda dari suku Children of Echoes; meluncur cepat menaiki tebing, menurunkan Elemental RES musuh lewat Sampler, dan memulihkan HP karakter aktif.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Xilonen",
+        "alias": [
+            "Xilonen GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/d4/Chasca_Wish.png/revision/latest?cb=20241120030619",
+        "soal": "Elemen: Anemo\nSenjata: Bow\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Peacemaker dari Flower-Feather Clan yang dibesarkan Qucusaur; melayang di udara menunggangi meriam revolver raksasa yang mengubah pelurunya mengikuti elemen rekan setim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Chasca",
+        "alias": [
+            "Chasca GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/41/Ororon_Wish.png/revision/latest?cb=20241120132727",
+        "soal": "Elemen: Electro\nSenjata: Bow\nWilayah: Natlan\nRarity: 4★\n\nPetunjuk: Pemuda eksentrik pecinta kebun sayur dari suku Masters of the Night-Wind yang sangat hormat pada Citlali; melompat tinggi ke udara dan memicu sambaran petir otomatis saat reaksi Electro-Charged aktif.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Ororon",
+        "alias": [
+            "Ororon GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/1/17/Mavuika_Wish.png/revision/latest?cb=20250101130321",
+        "soal": "Elemen: Pyro\nSenjata: Claymore\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Pemimpin Natlan sang Archon Api yang mengendarai motor tempur Flamestrider; mampu melaju di darat, air, tebing, hingga udara serta melancarkan tebasan matahari yang tak memakai Energy biasa.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Mavuika",
+        "alias": [
+            "Haborym",
+            "Pyro Archon"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/a/a4/Citlali_Wish.png/revision/latest?cb=20250101131214",
+        "soal": "Elemen: Cryo\nSenjata: Catalyst\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Dukun agung berumur ratusan tahun dari Masters of the Night-Wind yang sangat gemar membaca novel ringan dan mudah malu; memberi perisai Cryo tebal serta menurunkan Pyro dan Hydro RES lawan.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Citlali",
+        "alias": [
+            "Granny Itztli"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/93/Varesa_Wish.png/revision/latest?cb=20250326015546",
+        "soal": "Elemen: Electro\nSenjata: Catalyst\nWilayah: Natlan\nRarity: 5★\n\nPetunjuk: Pegulat bertanduk dari Collective of Plenty yang super doyan makan di kompetisi kuliner; berlari super cepat menerjang lawan lalu melancarkan Plunging Attack beruntun ber-Electro Damage besar.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Varesa",
+        "alias": [
+            "Varesa GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/3f/Iansan_Wish.png/revision/latest?cb=20261011133417",
+        "soal": "Elemen: Electro\nSenjata: Polearm\nWilayah: Natlan\nRarity: 4★\n\nPetunjuk: Pelatih kebugaran bertubuh mungil namun sangat kuat dari Collective of Plenty sekaligus salah satu pahlawan Natlan; memberikan bonus ATK besar bagi rekan tim yang terus aktif bergerak.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Iansan",
+        "alias": [
+            "Iansan GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/d/dd/Ifa_Wish.png/revision/latest?cb=20250507054936",
+        "soal": "Elemen: Anemo\nSenjata: Catalyst\nWilayah: Natlan\nRarity: 4★\n\nPetunjuk: Dokter hewan Saurian ramah dari Flower-Feather Clan yang selalu ditemani Qucusaur cerewet bernama Cacucu; terbang melayang sambil menembakkan peluru penyembuh tim dan penguat Swirl serta Electro-Charged.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Ifa",
+        "alias": [
+            "Ifa GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/91/Tartaglia_Wish.png/revision/latest?cb=20231214220746",
+        "soal": "Elemen: Hydro\nSenjata: Bow\nWilayah: Snezhnaya\nRarity: 5★\n\nPetunjuk: Fatui Harbinger peringkat ke-11 penggila pertarungan yang sangat menyayangi keluarganya di Snezhnaya; dapat berganti stance dari busur panah ke bilah pedang air jarak dekat dengan efek Riptide.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Tartaglia",
+        "alias": [
+            "Childe",
+            "Ajax"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0f/Aloy_Wish.png/revision/latest?cb=20231214213630",
+        "soal": "Elemen: Cryo\nSenjata: Bow\nWilayah: Luar Teyvat (Kolaborasi)\nRarity: 5★\n\nPetunjuk: Pemburu mesin dari dunia pasca-apokaliptik hasil kolaborasi spesial dengan game Horizon Zero Dawn; melempar bom es Freeze Bomb yang memecah menjadi banyak ranjau kecil.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Aloy",
+        "alias": [
+            "Aloy GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/e/e8/Skirk_Wish.png/revision/latest?cb=20250618025236",
+        "soal": "Elemen: Cryo\nSenjata: Sword\nWilayah: Abyss / Khusus\nRarity: 5★\n\nPetunjuk: Pendekar misterius murid Surtalogi sekaligus guru yang melatih Tartaglia di kedalaman Abyss; bertarung menggunakan energi Cryo khusus tanpa memakai Energy biasa dengan kombo pedang secepat kilat.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Skirk",
+        "alias": [
+            "Skirk GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/6/6d/Ineffa_Wish.png/revision/latest?cb=20250730090625",
+        "soal": "Elemen: Electro\nSenjata: Polearm\nWilayah: Nod-Krai\nRarity: 5★\n\nPetunjuk: Robot tempur sekaligus pengurus rumah tangga serbaguna ciptaan Aino di Nod-Krai yang membawa unit Birgitta; membuka reaksi khusus Lunar-Charged serta memberikan perisai Electro.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Ineffa",
+        "alias": [
+            "Ineffa GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/f/f3/Lauma_Wish.png/revision/latest?cb=20250910024839",
+        "soal": "Elemen: Dendro\nSenjata: Catalyst\nWilayah: Nod-Krai\nRarity: 5★\n\nPetunjuk: Moonchanter berkarisma pemimpin kaum Frostmoon Scions di Nod-Krai yang dapat berubah wujud menjadi rusa spiritual lincah dan memperkuat reaksi khusus Lunar-Bloom.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Lauma",
+        "alias": [
+            "Lauma GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/4/4d/Flins_Wish.png/revision/latest?cb=20250930200926",
+        "soal": "Elemen: Electro\nSenjata: Polearm\nWilayah: Nod-Krai\nRarity: 5★\n\nPetunjuk: Anggota Lightkeepers misterius penjaga pemakaman berkabut di Nod-Krai yang bertarung membawa lentera api biru dan melancarkan tebasan tombak berbasis reaksi Lunar-Charged.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Flins",
+        "alias": [
+            "Kyryll Chudomirovich Flins",
+            "Flins GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/7/73/Aino_Wish.png/revision/latest?cb=20250910025417",
+        "soal": "Elemen: Hydro\nSenjata: Claymore\nWilayah: Nod-Krai\nRarity: 4★\n\nPetunjuk: Penemu cilik jenius pemilik bengkel Clink-Clank Krumkake Craftshop di Nod-Krai sekaligus pencipta Ineffa; mengerahkan bebek mekanik penyemprot air untuk mengaplikasikan Hydro area.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Aino",
+        "alias": [
+            "Aino GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/9/9b/Nefer_Wish.png/revision/latest?cb=20251022051901",
+        "soal": "Elemen: Dendro\nSenjata: Catalyst\nWilayah: Nod-Krai\nRarity: 5★\n\nPetunjuk: Pemimpin cerdik Curatorium of Secrets di Nasha Town yang berasal dari gurun Sumeru; memanfaatkan efek reaksi Lunar-Bloom dan klon bayangan untuk menghasilkan damage Dendro tinggi.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Nefer",
+        "alias": [
+            "Nefer GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/3/36/Jahoda_Wish.png/revision/latest?cb=20260127111107",
+        "soal": "Elemen: Anemo\nSenjata: Bow\nWilayah: Nod-Krai\nRarity: 4★\n\nPetunjuk: Karyawan penuh semangat di Curatorium of Secrets yang bekerja di bawah Nefer dan bertarung dengan lengan mekanik; mengumpulkan elemen di botol khususnya untuk membantu reaksi tim.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Jahoda",
+        "alias": [
+            "Jahoda GI"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/2/22/Columbina_Wish.png/revision/latest?cb=20260114052008",
+        "soal": "Elemen: Hydro\nSenjata: Catalyst\nWilayah: Nod-Krai / Fatui\nRarity: 5★\n\nPetunjuk: Mantan Fatui Harbinger peringkat ke-3 sekaligus Moon Maiden dari Nod-Krai yang selalu tampil lembut dan misterius dengan mata tertutup; menguasai kekuatan bulan Hydro dan reaksi Lunar.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Columbina",
+        "alias": [
+            "Damselette",
+            "Kuutar"
+        ]
+    },
+    {
+        "url": "https://static.wikia.nocookie.net/gensin-impact/images/0/0f/Illuga_Wish.png/revision/latest?cb=20260205110314",
+        "soal": "Elemen: Geo\nSenjata: Polearm\nWilayah: Nod-Krai\nRarity: 4★\n\nPetunjuk: Komandan muda pasukan Lightkeepers di Nod-Krai yang gagah dan disiplin menjaga garis depan dari ancaman Wild Hunt; mendukung tim Geo dan reaksi Lunar-Crystallize dengan tombaknya.\n\nSiapakah nama karakter Genshin Impact ini?",
+        "jawaban": "Illuga",
+        "alias": [
+            "Illuga GI"
+        ]
+    }
+]
